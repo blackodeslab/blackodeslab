@@ -89,13 +89,9 @@ Architecture logicielle et développement d'applications web & mobiles robustes.
 
 **`New Continent Group DRC SARL · Ministère des ITPAFUH de la ville de Kinshasa`**
 
-#### 🧑‍💻 PLATEFORME DE TRADING BINAIRE ET MULTI-OPTIONS BASÉE SUR L'ALGORITHME LMSR (LOGARITHMIC MARKET SCORING RULE).
+#### 🧑‍💻 PLATEFORME DE TRADING BINAIRE ET MULTI-OPTIONS BASÉE SUR LE LMSR (LOGARITHMIC MARKET SCORING RULE).
 
-**`ZylOO Group SARL`**
-
-#### 🧑‍💻 DATA COLLECTION & ANALYTICS
-
-**`KARTILE, RDC`**
+**`ZylOO SARL`**
 
 ---
 
