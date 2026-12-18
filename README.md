@@ -4,12 +4,6 @@
 
 Architecture logicielle et développement d'applications web & mobiles robustes. Approche centrée sur la donnée, la scalabilité et l'impact concret.
 
-<p align="left">
-  <a href="mailto:blackodeslab@gmail.com">
-    <img alt="Email" title="Me contacter par email" src="https://custom-icon-badges.demolab.com/badge/-blackodeslab@gmail.com-EA4335?style=for-the-badge&logo=mail&logoColor=white&labelColor=C5221F"/>
-  </a>
-</p>
-
 ---
 
 ### 🧰 LANGAGES & FRAMEWORKS
